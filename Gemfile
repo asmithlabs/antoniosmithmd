@@ -57,4 +57,4 @@ gem "webauthn", "~> 3.5"
 
 gem "jwt", "~> 3.3"
 
-gem "diff-lcs", "~> 2.0"
+gem "diff-lcs", "~> 2.1"
