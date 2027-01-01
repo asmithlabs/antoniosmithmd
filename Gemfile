@@ -51,7 +51,7 @@ gem "bcrypt", "~> 3.1"
 
 gem "reverse_markdown", "~> 3.1"
 
-gem "nokogiri", "~> 1.19"
+gem "nokogiri", "~> 1.20"
 
 gem "webauthn", "~> 3.5"
 
